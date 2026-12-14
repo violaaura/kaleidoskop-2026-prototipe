@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=`w-full rounded-2xl bg-putih text-[16px] text-tinta shadow-widget ring-1 ring-tinta/10 outline-none transition placeholder:text-abu/70 hover:ring-tinta/20 focus:ring-2 focus:ring-ultramarin`,t=`ring-2 ring-red-50 hover:ring-red-50`,n=`rounded-2xl bg-putih shadow-widget ring-1 ring-tinta/10`;export{t as n,n as r,e as t};
