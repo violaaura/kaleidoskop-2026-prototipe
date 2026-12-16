@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{X as e,ft as t,mt as n}from"#entry";import{t as r}from"./BmP83cE4.js";var i={},a={class:`min-h-screen`};function o(r,i){return t(),e(`div`,a,[n(r.$slots,`default`)])}var s=r(i,[[`render`,o]]);export{s as default};
